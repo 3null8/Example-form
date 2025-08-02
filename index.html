@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-group.error input {
+            border-color: red;
+        }
+
+        .error-message {
+            color: red;
+            font-size: 0.85em;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .form-group.error .error-message {
+            display: block;
+        }
+
+        .error-icon {
+            color: red;
+            margin-left: 5px;
+            font-size: 1.2em;
+            display: none;
+        }
+
+        .form-group.error .error-icon {
+            display: inline-block;
+        }
+
+        button.error {
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Example form</h1>
+        <div class="summary">
+            All: 12 Need: <span id="need-count">7</span> Success: <span id="success-count"></span> Error: <span
+                id="error-count"></span>
+        </div>
+
+        <form id="exampleForm" method="POST">
+            <div class="form-row">
+                <div class="form-group" id="name-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please enter your name</div>
+                </div>
+                <div class="form-group" id="age-group">
+                    <label for="age">Age</label>
+                    <input type="text" id="age">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please enter your age</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="surname-group">
+                    <label for="surname">Surname</label>
+                    <input type="text" id="surname">
+                </div>
+                <div class="form-group" id="aboutYou-group">
+                    <label for="aboutYou">About You</label>
+                    <input type="text" id="aboutYou">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please tell us about you</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="email-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please enter your email address</div>
+                </div>
+                <div class="form-group" id="javascript-group">
+                    <label for="javascript">What is JavaScript?</label>
+                    <input type="text" id="javascript">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please answer the question</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="phoneNumber-group">
+                    <label for="phoneNumber">Phone number</label>
+                    <input type="text" id="phoneNumber">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please enter your phone number</div>
+                </div>
+                <div class="form-group" id="html-group">
+                    <label for="html">What is HTML?</label>
+                    <input type="text" id="html">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please answer the question</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="momsName-group">
+                    <label for="momsName">Your Mom's name</label>
+                    <input type="text" id="momsName">
+                </div>
+                <div class="form-group" id="css-group">
+                    <label for="css">What is CSS?</label>
+                    <input type="text" id="css">
+                    <small>Need to fill</small>
+                    <span class="error-icon">&#9888;</span>
+                    <div class="error-message">Please answer the question</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group" id="papsName-group">
+                    <label for="papsName">Your Pap's name</label>
+                    <input type="text" id="papsName">
+                </div>
+                <div class="form-group" id="favouriteCar-group">
+                    <label for="favouriteCar">Your favourite car</label>
+                    <input type="text" id="favouriteCar">
+                </div>
+            </div>
+
+            <button type="submit">Save changes</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
